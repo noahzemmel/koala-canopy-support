@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #193829;
+  background: #f9f4e8;
+  line-height: 1.6;
+}
+
+body { margin: 0; }
+main { max-width: 42rem; margin: auto; padding: 2.5rem 1.25rem 3rem; }
+nav { margin-bottom: 2rem; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.2; }
+h1 { font-size: clamp(2rem, 7vw, 3rem); margin: 0 0 1rem; }
+h2 { margin-top: 2rem; font-size: 1.35rem; }
+a { color: #285844; text-decoration-thickness: .12em; text-underline-offset: .18em; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
